@@ -1,0 +1,5 @@
+{
+  "name": "EspName",
+  "description": "Advanced game utility dashboard with ESP simulation, game injection, and file management capabilities.",
+  "requestFramePermissions": []
+}
